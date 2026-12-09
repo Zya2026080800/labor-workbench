@@ -1,0 +1,9 @@
+# T04 本地 OCR 依赖（目标 Python 3.13；已在 3.13.14 实测通过，低于 3.13 未验证）
+# 安装：py -3.13 -m pip install -r server/ocr/requirements.txt -i https://mirrors.aliyun.com/pypi/simple/
+# 也可用 OCR_PYTHON=<已安装 rapidocr 的解释器> node scripts/start_ocr.js 直接启动
+rapidocr>=3.10,<4
+onnxruntime>=1.18
+numpy>=1.24
+Pillow>=10
+pyclipper>=1.3
+shapely>=2.0

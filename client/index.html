@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>建筑劳务施工经营管理工作台</title>
+  <style>
+    body { font-family: -apple-system, "Microsoft YaHei", sans-serif; margin: 0; background: #f5f6f8; color: #1f2329; }
+    header { background: #1d3b5c; color: #fff; padding: 16px 24px; }
+    h1 { margin: 0; font-size: 18px; font-weight: 600; }
+    main { max-width: 860px; margin: 24px auto; padding: 0 16px; }
+    .card { background: #fff; border: 1px solid #e3e6eb; border-radius: 8px; padding: 20px; margin-bottom: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+    .kpi { background: #f7f9fc; border-radius: 6px; padding: 12px; }
+    .kpi b { display: block; font-size: 22px; color: #1d3b5c; margin-top: 6px; }
+    .ok { color: #128a5a; } .bad { color: #c0392b; }
+    button { background: #1d3b5c; color: #fff; border: 0; border-radius: 5px; padding: 8px 16px; cursor: pointer; }
+    pre { background: #f7f9fc; padding: 12px; border-radius: 6px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <header><h1>建筑劳务施工经营管理工作台 · B1 骨架</h1></header>
+  <main>
+    <section class="card">
+      <h2>服务健康状态</h2>
+      <div class="grid" id="kpis"></div>
+      <p><button id="refresh">刷新</button></p>
+      <pre id="raw">正在连接服务…</pre>
+    </section>
+    <section class="card">
+      <h2>鉴权自检</h2>
+      <p>不带令牌访问 <code>/api/demo</code> 应返回 403；带令牌应返回 200。</p>
+      <pre id="auth">—</pre>
+    </section>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>
